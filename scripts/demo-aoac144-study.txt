@@ -1,0 +1,7 @@
+Student Name: Sample Example
+Example University
+Bachelor of Science (Osteopathy) / Master of Health Science (Osteopathy)
+Completion date: 2021-07-01
+Subject Credits Grade
+OST101 Anatomy 6 HD
+OST102 Osteopathy 6 P

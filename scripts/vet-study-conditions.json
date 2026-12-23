@@ -1,0 +1,115 @@
+{
+ "medical-technicians-nec": {
+  "specialties": {
+   "Audiometrist": [
+    "Audiometry",
+    "Speech and Hearing Sciences",
+    "Hearing Device Prescription and Evaluation (Diploma level)"
+   ],
+   "Dialysis Technician": [
+    "Dialysis Technology",
+    "Nursing (with Dialysis content)"
+   ],
+   "Electroencephalographic Technician": [
+    "Neurophysiology",
+    "Electroneurodiagnostic Technology"
+   ],
+   "Mortuary Technician": [
+    "Funeral Science",
+    "Mortuary Theatre Practices",
+    "Mortuary Science",
+    "Biomedical Sciences (Anatomy)"
+   ],
+   "Orthotic and Prosthetic Technician": [
+    "Clinical Prosthetics and Orthotics"
+   ],
+   "Neurophysiological Technician": [
+    "Clinical Neurophysiology",
+    "Neurophysiology Technology"
+   ],
+   "Perfusionist": [
+    "Perfusion",
+    "Applied Science (Perfusion)"
+   ],
+   "Renal Technician": [
+    "Dialysis Technology"
+   ],
+   "Sleep Technician": [
+    "Sleep Science"
+   ]
+  }
+ },
+ "internal-auditor": {
+  "topics": [
+   "Risk Analysis",
+   "Business Law",
+   "Organisational Methods and Structures",
+   "Business Management",
+   "Accountancy",
+   "Business Process and Systems"
+  ]
+ },
+ "mine-deputy": {
+  "topics": [
+   "Mining Management/Operations",
+   "Work Safety",
+   "Risk Management",
+   "Plant Maintenance",
+   "Mine Emergency Preparedness and Response Procedures",
+   "Minimising Environmental Hazards",
+   "Resources",
+   "Process Engineering"
+  ]
+ },
+ "orthoptist": {
+  "negative": [
+   "Optometry",
+   "Ophthalmology"
+  ]
+ },
+ "naturopath": {
+  "negative": [
+   "Homeopathy",
+   "Ayurvedic Medicine",
+   "Ayurveda"
+  ]
+ },
+ "medical-administrator": {
+  "negative": [
+   "Dentistry",
+   "Nursing",
+   "Pharmacy"
+  ]
+ },
+ "sales-representative-industrial-products": {
+  "conditional": [
+   "Chemistry",
+   "Engineering",
+   "Machinery"
+  ],
+  "note": "请核对专业与本人实际销售的工业产品是否相符。"
+ },
+ "sales-representative-medical-and-pharmaceutical-products": {
+  "conditional": [
+   "Medicine",
+   "Dentistry",
+   "Pharmacy",
+   "Nursing",
+   "Podiatry"
+  ],
+  "note": "请核对专业与本人实际销售的医疗或药品类别是否相符。"
+ },
+ "intellectual-property-lawyer": {
+  "conditional": [
+   "Science",
+   "Engineering"
+  ],
+  "note": "理工类学历须与实际法律执业或工作领域相关。"
+ },
+ "private-tutors-and-teachers-nec": {
+  "note": "教学或所学科目须结合后续辅导经历核对。"
+ },
+ "potter-or-ceramic-artist": {
+  "note": "请结合课程及作品核对陶艺方向，不能仅凭美术学位名称判断。"
+ }
+}

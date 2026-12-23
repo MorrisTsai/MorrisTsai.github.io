@@ -1,0 +1,4 @@
+2025-01-01 - 2025-12-31 Data Scientist paid 38 hours per week
+Deployed machine learning models and set up model monitoring.
+Presented findings for decision-making.
+Did not handle data cleaning.

@@ -4,44 +4,6 @@ const contactForm = document.querySelector(".contact-form");
 const GOOGLE_ANALYTICS_MEASUREMENT_ID = "G-C2EGD547FP";
 let googleAnalyticsLoaded = false;
 
-function renderSharedSiteNavigation() {
-  if (!siteNav) return;
-  const inSchoolDirectory = /\/schools\//i.test(window.location.pathname.replace(/\\/g, "/"));
-  const prefix = inSchoolDirectory ? "../" : "";
-  const href = (path) => `${prefix}${path}`;
-  const homeSection = (section) => document.getElementById(section) ? `#${section}` : href(`index.html#${section}`);
-  siteNav.innerHTML = `
-    <details class="nav-dropdown"><summary>中学留学</summary><div>
-      <a href="${href("advisor-product-flow.html")}">私校申请与升学规划</a>
-      <a href="${href("aeas.html")}">升学衔接课程</a>
-      <a href="${href("under-18-welfare-guide.html")}">住宿监护与入学落地</a>
-      <a class="nav-advisor-link" href="${href("advisor-schools.html")}"><span>学校资料库</span></a>
-    </div></details>
-    <a class="nav-migration-link" href="${homeSection("migration")}">移民与签证</a>
-    <a href="${homeSection("shorts")}">短视频</a>
-    <a href="${href("pte.html")}">PTE 培训</a>
-    <a href="${href("camp.html")}">小留学</a>
-    <details class="nav-dropdown nav-guides-dropdown"><summary>升学指南</summary><div>
-      <a href="${href("guides.html")}">全部升学指南</a>
-      <a href="${href("aeas-exam-guide.html")}">AEAS 考试流程</a>
-      <a href="${href("aeas-score-report.html")}">AEAS 成绩报告</a>
-      <a href="${href("year-11-application-timeline.html")}">Year 11 申请时间线</a>
-      <a href="${href("under-18-welfare-guide.html")}">未满 18 岁住宿与监护安排</a>
-    </div></details>
-    <details class="nav-dropdown nav-account-dropdown"><summary>关于 Reward</summary><div>
-      <a href="${href("index.html#why-us")}">关于我们</a>
-      <a class="nav-consult-link" href="${href("index.html#contact")}">预约咨询</a>
-    </div></details>
-  `;
-  const currentFile = window.location.pathname.split("/").filter(Boolean).pop() || "index.html";
-  siteNav.querySelectorAll("a[href]").forEach((link) => {
-    const linkedFile = link.getAttribute("href")?.split("#")[0].split("?")[0].split("/").pop();
-    if (linkedFile && linkedFile === currentFile) link.setAttribute("aria-current", "page");
-  });
-}
-
-renderSharedSiteNavigation();
-
 function ensureGoogleTagQueue() {
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function gtag() {
@@ -118,11 +80,6 @@ function normalizeAnalyticsMetadata(metadata = {}) {
     .map(([key, value]) => [String(key).slice(0, 48), typeof value === "string" ? value.slice(0, 160) : value]));
 }
 
-const schoolMatch = window.location.pathname.match(/\/schools\/([^/]+)\.html$/i);
-if (schoolMatch) {
-  sendGoogleAnalyticsEvent("school_profile_view", { school: decodeURIComponent(schoolMatch[1]) });
-}
-
 document.addEventListener("click", (event) => {
   const target = event.target.closest?.("a, button, .wechat-card");
   if (!target) return;
@@ -151,35 +108,7 @@ if (menuToggle && siteNav) {
   });
 }
 
-function setupDropdownNavigation() {
-  const dropdowns = Array.from(document.querySelectorAll(".site-nav > details.nav-dropdown"));
-  if (!dropdowns.length) return;
 
-  dropdowns.forEach((dropdown) => {
-    dropdown.addEventListener("toggle", () => {
-      if (!dropdown.open) return;
-      dropdowns.forEach((otherDropdown) => {
-        if (otherDropdown !== dropdown) otherDropdown.open = false;
-      });
-    });
-  });
-
-  document.addEventListener("click", (event) => {
-    if (event.target instanceof Element && event.target.closest(".nav-dropdown")) return;
-    dropdowns.forEach((dropdown) => {
-      dropdown.open = false;
-    });
-  });
-
-  document.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape") return;
-    dropdowns.forEach((dropdown) => {
-      dropdown.open = false;
-    });
-  });
-}
-
-setupDropdownNavigation();
 
 if (contactForm) {
   contactForm.addEventListener("submit", async (event) => {
@@ -219,7 +148,7 @@ if (contactForm) {
       }
     } catch (error) {
       if (note) {
-        note.textContent = "发送失败，请稍后再试，或直接通过微信/电话联系我们。";
+        note.textContent = "发送失败，请稍后再试，或直接通过微信联系我们。";
       }
     } finally {
       if (submitButton) {
@@ -229,3 +158,17 @@ if (contactForm) {
     }
   });
 }
+
+document.querySelectorAll("[data-service]").forEach(link => {
+  link.addEventListener("click", () => {
+    if (contactForm) contactForm.elements.service.value = link.dataset.service;
+  });
+});
+
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && siteNav?.classList.contains('is-open')) {
+    siteNav.classList.remove('is-open')
+    menuToggle.setAttribute('aria-expanded','false')
+    menuToggle.focus()
+  }
+})

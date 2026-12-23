@@ -1,8 +1,7 @@
 $ErrorActionPreference = "Stop"
 
 $Root = Split-Path -Parent $MyInvocation.MyCommand.Path
-$Files = @(Get-ChildItem -LiteralPath $Root -Filter "*.html" -File) +
-  @(Get-ChildItem -LiteralPath (Join-Path $Root "schools") -Filter "*.html" -File)
+$Files = @(Get-ChildItem -LiteralPath $Root -Filter "*.html" -File)
 $Utf8 = [System.Text.UTF8Encoding]::new($false)
 $Changed = 0
 

@@ -1,0 +1,822 @@
+{
+ "aboriginal-and-torres-strait-islander-health-worker": [
+  "Indigenous Health Primary Care Practice"
+ ],
+ "agricultural-and-agritech-technician": [
+  "Agricultural Science",
+  "Animal Science & Management",
+  "Crop Science",
+  "Agronomy",
+  "Viticulture",
+  "Plant and Animal Production"
+ ],
+ "agricultural-research-scientist": [
+  "Agricultural Science"
+ ],
+ "agronomist": [
+  "Agricultural Science",
+  "Animal Science & Management",
+  "Crop Science",
+  "Agronomy",
+  "Viticulture",
+  "Plant and Animal Production"
+ ],
+ "air-transport-professionals-nec": [
+  "Flight crew training"
+ ],
+ "ambulance-officer": [
+  "Paramedicine",
+  "Paramedic Science",
+  "Paramedical Science (Ambulance)",
+  "Paramedic Practice"
+ ],
+ "amusement-centre-manager-0": [
+  "Facilities Management",
+  "Business Management"
+ ],
+ "animal-husbandry-technician": [
+  "Animal Science",
+  "Veterinary Science",
+  "Livestock production",
+  "Primary industries",
+  "Animal agriculture"
+ ],
+ "apiaristbeekeeper": [
+  "Beekeeping",
+  "Intensive Agriculture",
+  "Animal Science",
+  "Zoology",
+  "Entomology"
+ ],
+ "aquaculture-or-fisheries-scientist": [
+  "Aquaculture",
+  "Marine Science",
+  "Marine Biology",
+  "Fisheries",
+  "Agriculture"
+ ],
+ "aquaculture-or-fisheries-technician": [
+  "Aquaculture",
+  "Marine Science",
+  "Marine Biology",
+  "Fisheries",
+  "Agriculture"
+ ],
+ "archaeologist": [
+  "Archaeology"
+ ],
+ "architectural-building-and-surveying-technicians-nec": [
+  "Architecture",
+  "Building Design",
+  "Surveying"
+ ],
+ "archivist": [
+  "Archival/archives administration/science"
+ ],
+ "art-director-film-television-or-stage": [
+  "Dramatic Arts (Design)",
+  "Production Development"
+ ],
+ "artistic-director": [
+  "Dramatic Arts",
+  "Dance",
+  "Music"
+ ],
+ "arts-administrator-or-manager": [
+  "Arts Administration or Management",
+  "Arts and Cultural Management",
+  "Art Curatorship",
+  "Fine Arts",
+  "Art History",
+  "Aboriginal Cultural Heritage Management"
+ ],
+ "audiologist": [
+  "Audiology",
+  "Clinical Audiology",
+  "Audiology Studies"
+ ],
+ "author": [
+  "Creative Writing",
+  "Communication \u2013 Writing and Cultural Studies",
+  "Media and Communications",
+  "Creative Arts",
+  "Creative Industries",
+  "Writing",
+  "Screen Writing",
+  "Arts \u2013 Non-Fiction Writing",
+  "Arts \u2013 Interpretive Writing",
+  "Journalism",
+  "Creative Arts and Industries \u2013 Communication",
+  "Professional Writing",
+  "Writing and Publishing"
+ ],
+ "beauty-therapist": [
+  "Beauty Therapy",
+  "Salon Management",
+  "Nail Technology"
+ ],
+ "biotechnologist": [
+  "Biotechnology",
+  "Bioinformatics",
+  "Computational Biology",
+  "Gene Technologies",
+  "Molecular Genetics",
+  "Cell and Developmental Biology",
+  "Environmental Biotechnology"
+ ],
+ "book-or-script-editor": [
+  "Communications",
+  "English",
+  "Journalism",
+  "Media Studies",
+  "Professional Writing",
+  "Book Editing",
+  "Publishing"
+ ],
+ "botanist": [
+  "Botany"
+ ],
+ "building-and-engineering-technicians-nec": [
+  "Building Design",
+  "Construction",
+  "Engineering Design or Technology (Civil)"
+ ],
+ "building-associate": [
+  "Building and Construction"
+ ],
+ "cardiac-technician": [
+  "Cardiac Technology",
+  "Diagnostic Radiography",
+  "Health Science",
+  "Medical Science",
+  "Nursing",
+  "Physiotherapy",
+  "Exercise Physiology",
+  "Biophysics",
+  "Exercise and Sport Science"
+ ],
+ "cartographer": [
+  "Cartography"
+ ],
+ "cinema-or-theatre-manager": [
+  "Arts Management",
+  "Business Management"
+ ],
+ "clerk-of-court": [
+  "Law",
+  "Legal Services",
+  "Legal Practice",
+  "Legal Studies",
+  "Justice",
+  "Crime and Justice Studies",
+  "Paralegal Studies"
+ ],
+ "clinical-coder": [
+  "Health Information Management",
+  "Medical Records Management"
+ ],
+ "clothing-trades-workers-nec": [
+  "Clothing production",
+  "Textiles",
+  "Fashion Design"
+ ],
+ "composer-0": [
+  "Music Theory and Composition"
+ ],
+ "conservation-officer": [
+  "Agricultural Science",
+  "Environmental Studies"
+ ],
+ "construction-project-manager": [
+  "Construction Project Management",
+  "Building Technology",
+  "Building Science",
+  "Civil Engineering"
+ ],
+ "content-creator-marketing": [
+  "Marketing",
+  "Advertising",
+  "Business Communications",
+  "Public Relations"
+ ],
+ "corporate-services-manager": [
+  "Business Management",
+  "Organisation Management"
+ ],
+ "dental-hygienist": [
+  "Dental Hygiene",
+  "Dental Hygiene Therapy",
+  "Oral Health Therapy"
+ ],
+ "director-of-photography": [
+  "Cinematography and Film/Video Production"
+ ],
+ "diver": [
+  "Hyperbaric Operations"
+ ],
+ "diversional-therapist": [
+  "Diversional Therapy"
+ ],
+ "diving-instructor-open-water": [
+  "Hyperbaric Operations",
+  "Hyperbaric Operations (Diving Supervision)"
+ ],
+ "driving-instructor": [
+  "Road Transport - Car Driving Instruction"
+ ],
+ "earth-science-technician": [
+  "Laboratory Technology"
+ ],
+ "economist": [
+  "Economics"
+ ],
+ "education-adviser": [
+  "Curriculum Studies",
+  "Education Studies"
+ ],
+ "education-reviewer": [
+  "Curriculum Studies",
+  "Education Studies"
+ ],
+ "emergency-service-worker": [
+  "Emergency Service Delivery Operations",
+  "Emergency Preparedness and Response Systems",
+  "Accident-Emergency Procedures",
+  "Accident Rescue for Emergency Service Personnel",
+  "Emergency Risk Assessment and Management",
+  "Public Safety (Community Safety)"
+ ],
+ "entertainer-or-variety-artist": [
+  "Acting",
+  "Music",
+  "Dancing",
+  "Entertainment",
+  "Performance"
+ ],
+ "entomologist": [
+  "Entomology",
+  "Biosecurity",
+  "Animal Science",
+  "Biological Science",
+  "Ecology"
+ ],
+ "environmental-consultant": [
+  "Environmental Science",
+  "Environmental Engineering",
+  "Maritime and Coastal Engineering",
+  "Ecology Conservation Science",
+  "Climate Science",
+  "Environmental Policy & Management"
+ ],
+ "environmental-health-officer": [
+  "Environmental Health"
+ ],
+ "environmental-research-scientist": [
+  "Environmental Science",
+  "Climate Science",
+  "Environment and Sustainability",
+  "Environmental Engineering"
+ ],
+ "environmental-scientists-nec": [
+  "Environmental Science"
+ ],
+ "film-television-radio-and-stage-directors-nec": [
+  "Cinematography",
+  "Radio and Television Studies",
+  "Drama/Theatre Arts"
+ ],
+ "financial-investment-adviser": [
+  "Finance",
+  "Financial Planning",
+  "Economics",
+  "Econometrics",
+  "Actuarial Studies",
+  "Accounting",
+  "General Business",
+  "Commerce"
+ ],
+ "financial-investment-manager": [
+  "Finance",
+  "Financial Planning",
+  "Economics",
+  "Econometrics",
+  "Actuarial Studies"
+ ],
+ "fisheries-officer": [
+  "Fisheries Compliance",
+  "Fisheries and Aquaculture",
+  "Natural Resource Management",
+  "Environmental Science",
+  "Environmental Management"
+ ],
+ "flight-attendant": [
+  "Aviation (Cabin Crew)",
+  "Travel and Tourism Management",
+  "Hospitality Management",
+  "Customer Service Management"
+ ],
+ "flying-instructor": [
+  "Flight instruction"
+ ],
+ "footballer": [
+  "Sport - Football"
+ ],
+ "forester-forest-scientist": [
+  "Forestry Studies"
+ ],
+ "funeral-director": [
+  "Funeral Services",
+  "Funeral Operations"
+ ],
+ "gallery-or-museum-curator": [
+  "Curatorial or Museum Studies"
+ ],
+ "geophysicist": [
+  "Geophysics"
+ ],
+ "gymnastics-coach-or-instructor": [
+  "Sports Coaching and Instruction"
+ ],
+ "health-information-manager": [
+  "Health Information Management"
+ ],
+ "health-practice-manager": [
+  "Practice Management",
+  "Professional Practice Leadership",
+  "Health Administration",
+  "Health Services Management",
+  "Business Administration",
+  "Management"
+ ],
+ "homeopath": [
+  "Homeopathy"
+ ],
+ "horse-riding-coach-or-instructor": [
+  "Sports Coaching and Instruction"
+ ],
+ "hydrogeologist": [
+  "Hydrogeology"
+ ],
+ "hydrographer": [
+  "Hydrography"
+ ],
+ "industrial-designer": [
+  "Industrial Design"
+ ],
+ "information-and-organisation-professionals-nec": [
+  "Business Administration",
+  "Management",
+  "Commerce (with business administration focus)",
+  "Information Management"
+ ],
+ "insurance-agent": [
+  "Insurance",
+  "Business",
+  "Commerce",
+  "Management"
+ ],
+ "intensive-care-ambulance-paramedic": [
+  "Intensive Care Paramedical Studies (Ambulance)"
+ ],
+ "interior-decorator": [
+  "Interior Decorating"
+ ],
+ "interior-designer": [
+  "Interior Design"
+ ],
+ "internal-auditor": [
+  "Accounting",
+  "Commerce",
+  "Business"
+ ],
+ "irrigation-designer": [
+  "Agriculture",
+  "Precision farming",
+  "Irrigation",
+  "Irrigation management",
+  "Water Resources"
+ ],
+ "irrigation-technician": [
+  "Irrigation technology",
+  "Horticulture",
+  "Production Horticulture"
+ ],
+ "jewellery-designer": [
+  "Jewellery Design",
+  "Fine Arts",
+  "Studio Art"
+ ],
+ "judicial-and-other-legal-professionals-nec": [
+  "Law",
+  "Legal Studies"
+ ],
+ "laboratory-manager": [
+  "Laboratory Technology",
+  "Laboratory Management"
+ ],
+ "landscape-architect": [
+  "Landscape Architecture"
+ ],
+ "law-clerk": [
+  "Law",
+  "Legal Services",
+  "Legal Practice",
+  "Legal Studies",
+  "Justice",
+  "Crime and Justice Studies",
+  "Paralegal Studies"
+ ],
+ "legal-secretary": [
+  "Law",
+  "Legal Services",
+  "Legal Practice",
+  "Legal Studies",
+  "Business Administration",
+  "Business"
+ ],
+ "librarian": [
+  "Librarianship"
+ ],
+ "library-technician": [
+  "Librarianship"
+ ],
+ "lifeguard": [
+  "Aquatics and Community Recreation",
+  "Public Safety (Aquatic Rescue)"
+ ],
+ "marine-transport-professionals-nec": [
+  "Marine Science",
+  "Maritime Technology and Logistics",
+  "Marine Environment"
+ ],
+ "master-fisher": [
+  "Fisheries Studies"
+ ],
+ "meat-inspector": [
+  "Agriculture",
+  "Food Processing Technology"
+ ],
+ "media-producer-excluding-video": [
+  "Radio and Television Studies"
+ ],
+ "medical-administrator": [
+  "Medicine"
+ ],
+ "metallurgical-or-materials-technician": [
+  "Manufacturing Engineering and Technology",
+  "Metallurgical Technology"
+ ],
+ "metallurgist": [
+  "Metallurgy",
+  "Metallurgical Engineering",
+  "Minerals Engineering",
+  "Materials Engineering"
+ ],
+ "microbiologist": [
+  "Microbiology",
+  "Microbiology and Immunology",
+  "Molecular Genetics",
+  "Biomedical Science",
+  "Biotechnology",
+  "Medical Laboratory Sciences"
+ ],
+ "migration-agent-immigration-consultant": [
+  "Migration Law (and Practice)"
+ ],
+ "music-director": [
+  "Music"
+ ],
+ "natural-and-physical-science-professionals-nec": [
+  "Ceramic Science"
+ ],
+ "naturopath": [
+  "Naturopathy",
+  "Naturopathic Medicine"
+ ],
+ "newspaper-or-periodical-editor": [
+  "Media Studies",
+  "Written Communication",
+  "Journalism"
+ ],
+ "nutritionist": [
+  "Nutrition"
+ ],
+ "occupational-health-and-safety-adviser": [
+  "Occupational Health and Safety",
+  "Workplace Health and Safety",
+  "Occupational Hygiene"
+ ],
+ "organisation-and-methods-analyst": [
+  "Business Management",
+  "Organisation Management"
+ ],
+ "orthoptist": [
+  "Orthoptics"
+ ],
+ "other-draftsperson": [
+  "Aerospace Engineering",
+  "Architecture",
+  "Architectural Drafting",
+  "Building Design",
+  "Construction",
+  "Engineering Design",
+  "Engineering (Technical)",
+  "Naval Architecture",
+  "Marine Engineering"
+ ],
+ "other-sports-coach-or-instructor": [
+  "Sports Coaching and Development"
+ ],
+ "painter-visual-arts": [
+  "Painting"
+ ],
+ "patents-examiner": [
+  "Science",
+  "Engineering",
+  "Law"
+ ],
+ "pet-groomer": [
+  "Animal care services",
+  "Domestic animal care",
+  "Pet grooming",
+  "Animal Science and management"
+ ],
+ "photographers-assistant": [
+  "Photography"
+ ],
+ "physicist": [
+  "Physics",
+  "Astrophysics",
+  "Engineering (Physics)",
+  "Nuclear Physics",
+  "Computational Physics"
+ ],
+ "plumbing-inspector": [
+  "Plumbing and Services (plumbing stream)"
+ ],
+ "policy-analyst": [
+  "Policy Studies"
+ ],
+ "potter-or-ceramic-artist": [
+  "Ceramic Arts",
+  "Ceramics",
+  "Pottery",
+  "Fine Arts"
+ ],
+ "poultry-farmer": [
+  "Animal/Livestock Science",
+  "Veterinary Science",
+  "Agriculture Science"
+ ],
+ "practice-managers-nec": [
+  "Office Management"
+ ],
+ "primary-health-organisation-manager": [
+  "Medicine",
+  "Health Administration",
+  "Health Services Management"
+ ],
+ "primary-product-inspectors-nec": [
+  "Agriculture",
+  "Food Processing Technology",
+  "Horticulture"
+ ],
+ "primary-products-assurance-and-inspection-officers-nec": [
+  "Agriculture",
+  "Food Processing Technology",
+  "Horticulture"
+ ],
+ "primary-products-quality-assurance-officer": [
+  "Agriculture",
+  "Food processing technology",
+  "Horticulture",
+  "Food technology",
+  "Meat Inspection",
+  "Animal and plant biochemistry",
+  "Dairy",
+  "Broadacre production",
+  "Consumer food and health",
+  "Microbiology",
+  "Biotechnology"
+ ],
+ "print-journalist": [
+  "Journalism",
+  "Media Studies",
+  "Written Communication"
+ ],
+ "production-manager-forestry": [
+  "Forestry Studies"
+ ],
+ "production-manager-manufacturing": [
+  "Manufacturing",
+  "Operations Management"
+ ],
+ "production-manager-mining": [
+  "Mining Engineering"
+ ],
+ "program-director-television-or-radio": [
+  "Radio and Television"
+ ],
+ "program-or-project-administrator": [
+  "Project Management"
+ ],
+ "project-builder": [
+  "Building Science and Technology",
+  "Building Construction Management"
+ ],
+ "property-manager": [
+  "Real Estate",
+  "Property Management"
+ ],
+ "psychotherapist": [
+  "Counselling",
+  "Psychotherapy"
+ ],
+ "quarantine-officer": [
+  "Agriculture",
+  "Food Processing Technology"
+ ],
+ "radio-journalist": [
+  "Broadcast Journalism"
+ ],
+ "radio-presenter": [
+  "Broadcast Journalism",
+  "Media Studies",
+  "Radio and Television",
+  "Radio Announcing"
+ ],
+ "real-estate-agency-principal": [
+  "Real Estate Agency Management"
+ ],
+ "real-estate-agent": [
+  "Real Estate",
+  "Property"
+ ],
+ "records-manager": [
+  "Information Management"
+ ],
+ "recreation-officer-recreation-coordinator": [
+  "Sport and Recreation (Leisure) Activities"
+ ],
+ "recruitment-consultant": [
+  "Human Resource Management",
+  "Human Resource Strategy",
+  "Organisational Development",
+  "Organisational Psychology",
+  "Workforce Analytics",
+  "Diversity and Inclusion"
+ ],
+ "regional-education-manager": [
+  "Teacher Education",
+  "Educational System Administration"
+ ],
+ "rehabilitation-counsellor": [
+  "Rehabilitation Counselling",
+  "Rehabilitation Studies",
+  "Rehabilitation Science",
+  "Behavioural Science",
+  "Psychology"
+ ],
+ "respiratory-scientist": [
+  "Medicine",
+  "Clinical studies",
+  "Respiratory Science",
+  "Human biology",
+  "Life Science"
+ ],
+ "respiratory-technician": [
+  "Medicine",
+  "Clinical studies",
+  "Respiratory Science",
+  "Human biology",
+  "Life Science"
+ ],
+ "retirement-village-manager": [
+  "Hospitality Management",
+  "Aged Care Management"
+ ],
+ "safety-inspector": [
+  "Work Health and Safety",
+  "Occupational Hygiene",
+  "Ergonomics",
+  "Safety Science"
+ ],
+ "school-principal": [
+  "Teaching Education",
+  "Education"
+ ],
+ "sculptor": [
+  "Sculpture"
+ ],
+ "security-consultant-0": [
+  "Security and Risk Management",
+  "Security Operations"
+ ],
+ "singer": [
+  "Voice and Opera"
+ ],
+ "snowsport-instructor": [
+  "Sports Coaching and Instruction"
+ ],
+ "sports-administrator": [
+  "Sports Administration"
+ ],
+ "sports-centre-manager": [
+  "Sports Management",
+  "Recreation Management",
+  "Business Management",
+  "Facilities and Operations Management"
+ ],
+ "sports-development-officer": [
+  "Sports development"
+ ],
+ "stage-manager": [
+  "Stage Management"
+ ],
+ "supply-chain-analyst": [
+  "Supply Chain Management",
+  "Business Management",
+  "Systems Engineering"
+ ],
+ "swimming-coach-or-instructor": [
+  "Sports Coaching and Development"
+ ],
+ "technical-director": [
+  "Radio and Television Broadcast Technology"
+ ],
+ "technical-writer": [
+  "Technical and Business Writing",
+  "English",
+  "Journalism",
+  "Communications"
+ ],
+ "television-journalist": [
+  "Media Studies"
+ ],
+ "television-presenter": [
+  "Broadcast Journalism",
+  "Media Studies",
+  "Radio and Television",
+  "Television Announcing"
+ ],
+ "tennis-coach": [
+  "Sports Coaching and Development"
+ ],
+ "tour-guide": [
+  "Guiding",
+  "Tourism",
+  "Travel and Tourism Studies"
+ ],
+ "training-and-development-professional": [
+  "Human Resources Development"
+ ],
+ "travel-consultant": [
+  "Tourism",
+  "Travel and Tourism Studies"
+ ],
+ "tree-worker": [
+  "Arboriculture",
+  "Forestry",
+  "Horticulture"
+ ],
+ "trust-officer": [
+  "Law",
+  "Legal Services",
+  "Legal Practice",
+  "Legal Studies",
+  "Justice",
+  "Crime and Justice Studies",
+  "Paralegal Studies",
+  "Personal Trust Administration"
+ ],
+ "urban-and-regional-planner": [
+  "Urban Planning"
+ ],
+ "valuer": [
+  "Valuation"
+ ],
+ "vegetable-grower-aus-market-gardener-nz": [
+  "Agriculture",
+  "Horticulture",
+  "Agribusiness",
+  "Botany",
+  "Biotechnology (applied in agriculture)",
+  "Primary production",
+  "Rural business management",
+  "Agricultural economics"
+ ],
+ "visual-arts-and-crafts-professionals-nec": [
+  "Visual Arts and Crafts"
+ ],
+ "workplace-relations-adviser": [
+  "Human Resource Management",
+  "Industrial Relations",
+  "Change Management"
+ ],
+ "zookeeper": [
+  "Zoology",
+  "Animal biology",
+  "Animal husbandry",
+  "Veterinary nursing"
+ ]
+}

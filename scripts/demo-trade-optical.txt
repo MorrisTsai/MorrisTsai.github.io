@@ -1,0 +1,15 @@
+HLT47825 Certificate IV in Optical Dispensing
+Qualification release: R1
+Clinical direct client contact hours: 99.5
+HLTOPD006 C
+HLTOPD007 C
+HLTOPD008 C
+HLTOPD009 C
+HLTOPD011 C
+HLTWHS001 C
+BSBOPS304 C
+CHCCOM005 C
+CHCDIV001 C
+HLTOPD010 C
+HLTWHS003 C
+BSBWHS332X C

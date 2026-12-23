@@ -1,0 +1,9 @@
+Bachelor of Information Technology
+Major: Information Technology
+Subject Credits Grade
+ICT101 Database Management 6 HD
+ICT102 Statistical Modelling 6 C
+ICT201 Machine Learning 6 D
+ICT301 Model Evaluation 6 HD
+ICT401 Data Governance 6 N
+Completion date: 2024-12-31

@@ -1,0 +1,26 @@
+CCEA Form B
+CCEA Application: 2026-01-01
+CCEA Graduation: 2017-12-31
+CCEA Stage 1 letter: 2026-03-01
+CCEA Stage 2 first: 2026-06-01
+CCEA Stage 2 last: 2026-06-04
+CCEA CST 1: 80%
+CCEA CST 2: 80%
+CCEA CST 3: 80%
+CCEA CST 4: 80%
+CCEA CST 5: 80%
+CCEA CST 6: 80%
+CCEA CST final: 80%
+CCEA Section 3: 50%
+CCEA Section 4: 50%
+CCEA Section 5: 50%
+CCEA Section 6: 50%
+CCEA Section 3 attempts: 1
+CCEA Section 4 attempts: 1
+CCEA Section 5 attempts: 1
+CCEA Section 6 attempts: 1
+CCEA Section 7 attempts: 1
+CCEA Section 8 attempts: 1
+CCEA Section 9 attempts: 1
+CCEA Section 10 attempts: 1
+CCEA CST 1: 80%

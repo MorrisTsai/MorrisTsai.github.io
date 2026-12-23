@@ -2,18 +2,18 @@
 
 The existing public reading room is published at https://www.rewardschool.com.au/migration/.
 This is the primary publication target, including all future reading-room updates
-(user instruction, 2026-11-19). The homepage opens with the existing consultation photograph and study, migration
-and visa planning introduction. The dedicated illustrated migration section follows
-as the second section, with question lookup, bilingual library and case-study links.
-The main navigation places its entrance before PTE coaching. The shared navigation
-and HTML fallbacks use the same URL, including school profiles in subdirectories.
+(user instruction, 2026-11-19). The homepage links directly to the reading room in the main navigation, with separate links for question lookup, the bilingual library and cases below the university and graduation guidance.
 
-The original application source remains in the sibling Migration workspace:
-`../Migration/migration-reader`. After changing and validating that application,
+Sites version 29 was published from the synchronized source checkout
+`../Migration/migration-reader-release203/.sites-checkout` at commit
+`0eaf0fc8f82ad49f4d5f3352731e9402ae29c9ba`. Use the current Sites source
+for future Worker releases. The older sibling checkout lacks the PR API.
+The Worker also serves /api/pr/status, /api/pr/analyse and /api/pr/extract.
+Run scripts/check-pr-api.mjs and scripts/check-law-agent.mjs after building. After changing and validating that application,
 run from this checkout:
 
 ```
-node scripts/sync-migration-reader.mjs
+node scripts/sync-migration-reader.mjs ../Migration/migration-reader-release203/.sites-checkout/dist
 ```
 
 An alternate source `dist` path can be supplied as the first argument. The exporter

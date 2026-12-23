@@ -1,0 +1,6 @@
+Year Semester Unit code Unit title Credit Points Mark Grade
+2023 S1 COMP10001 Software development 12.5 85 H1
+2023 S2 LAW10002 Business law 12.5 76 H2A
+2024 Semester 1 COMP10003 Web development 12.5 49 NH
+2024 Semester 2 COMP10004 Machine learning 12.5 - WDN
+Total earned credits: 25

@@ -1,0 +1,8 @@
+MEM40119 Certificate IV in Engineering
+Qualification release: R3
+MEM04020 C
+MEM04021 C
+MEM04022 C
+MEM03003 C
+MEM03004 C
+MEM07005 C

@@ -1,0 +1,5 @@
+Master of Computing
+Subject Credits Grade
+FIT5001 Applied Software Development 10 HD
+BUS5002 Business Law 5 P
+FIT5003 Machine Learning 10 N

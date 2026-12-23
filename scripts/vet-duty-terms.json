@@ -1,0 +1,908 @@
+{
+ "animal-attendants-and-trainers-nec": [
+  {
+   "source": "Crutching Contractor",
+   "label": "羊隻局部剪毛",
+   "study": [
+    "sheep husbandry",
+    "sheep shearing",
+    "animal husbandry",
+    "羊隻飼養",
+    "绵羊饲养"
+   ],
+   "duty": [
+    "crutching sheep",
+    "crutched sheep",
+    "sheep crutching",
+    "羊隻局部剪毛",
+    "绵羊局部剪毛"
+   ]
+  }
+ ],
+ "antique-dealer": [
+  {
+   "source": "buys and sells antiques",
+   "label": "古董交易",
+   "study": [
+    "antiques",
+    "decorative arts",
+    "art history",
+    "古董",
+    "藝術史",
+    "艺术史"
+   ],
+   "duty": [
+    "buying antiques",
+    "bought antiques",
+    "selling antiques",
+    "sold antiques",
+    "traded antiques",
+    "古董買賣",
+    "古董买卖"
+   ]
+  },
+  {
+   "source": "value antiques",
+   "label": "古董估價",
+   "study": [
+    "antique valuation",
+    "art valuation",
+    "古董估價",
+    "古董估价"
+   ],
+   "duty": [
+    "valued antiques",
+    "appraised antiques",
+    "valuing antiques",
+    "古董估價",
+    "古董估价"
+   ]
+  }
+ ],
+ "auctioneer": [
+  {
+   "source": "taking offers",
+   "label": "主持拍賣",
+   "study": [
+    "auctioneering",
+    "auction law",
+    "拍賣實務",
+    "拍卖实务"
+   ],
+   "duty": [
+    "conducted auctions",
+    "took bids",
+    "accepted bids",
+    "calling bids",
+    "主持拍賣",
+    "主持拍卖"
+   ]
+  }
+ ],
+ "beef-cattle-farmer": [
+  {
+   "source": "raise beef",
+   "label": "肉牛飼養",
+   "study": [
+    "beef production",
+    "cattle husbandry",
+    "animal science",
+    "畜牧學",
+    "畜牧学"
+   ],
+   "duty": [
+    "raising beef cattle",
+    "raised beef cattle",
+    "bred beef cattle",
+    "飼養肉牛",
+    "饲养肉牛"
+   ]
+  }
+ ],
+ "complementary-health-therapists-nec": [
+  {
+   "source": "Music Therapist",
+   "label": "音樂治療",
+   "study": [
+    "music therapy",
+    "音樂治療",
+    "音乐治疗"
+   ],
+   "duty": [
+    "delivered music therapy",
+    "conducted music therapy",
+    "music therapy sessions",
+    "音樂治療介入",
+    "音乐治疗干预"
+   ]
+  },
+  {
+   "source": "Dance Therapist",
+   "label": "舞蹈治療",
+   "study": [
+    "dance therapy",
+    "dance movement therapy",
+    "舞蹈治療",
+    "舞蹈治疗"
+   ],
+   "duty": [
+    "delivered dance therapy",
+    "dance therapy sessions",
+    "dance movement therapy sessions",
+    "舞蹈治療介入",
+    "舞蹈治疗干预"
+   ]
+  },
+  {
+   "source": "Play Therapist",
+   "label": "遊戲治療",
+   "study": [
+    "play therapy",
+    "遊戲治療",
+    "游戏治疗"
+   ],
+   "duty": [
+    "delivered play therapy",
+    "play therapy sessions",
+    "遊戲治療介入",
+    "游戏治疗干预"
+   ]
+  },
+  {
+   "source": "Hypnotherapist",
+   "label": "催眠治療",
+   "study": [
+    "hypnotherapy",
+    "催眠治療",
+    "催眠治疗"
+   ],
+   "duty": [
+    "provided hypnotherapy",
+    "hypnotherapy sessions",
+    "實施催眠治療",
+    "实施催眠治疗"
+   ]
+  },
+  {
+   "source": "Drama Therapist",
+   "label": "戲劇治療",
+   "study": [
+    "drama therapy",
+    "戲劇治療",
+    "戏剧治疗"
+   ],
+   "duty": [
+    "delivered drama therapy",
+    "drama therapy sessions",
+    "戲劇治療介入",
+    "戏剧治疗干预"
+   ]
+  }
+ ],
+ "conservator": [
+  {
+   "source": "conservation of materials",
+   "label": "文物保存",
+   "study": [
+    "art conservation",
+    "materials conservation",
+    "preventive conservation",
+    "文物保存",
+    "文物修復",
+    "文物修复"
+   ],
+   "duty": [
+    "conserved artefacts",
+    "conservation of objects",
+    "conserved museum objects",
+    "restored artworks",
+    "修復文物",
+    "修复文物"
+   ]
+  }
+ ],
+ "court-bailiff-or-sherriff-aus-court-collections-officer-nz": [
+  {
+   "source": "court orders",
+   "label": "執行法院命令",
+   "study": [
+    "civil procedure",
+    "court administration",
+    "legal studies",
+    "民事訴訟",
+    "民事诉讼"
+   ],
+   "duty": [
+    "enforced court orders",
+    "executed court orders",
+    "served summonses",
+    "執行法院命令",
+    "执行法院命令"
+   ]
+  }
+ ],
+ "crop-farmers-nec": [
+  {
+   "source": "mushroom farmer",
+   "label": "食用菇栽培",
+   "study": [
+    "mycology",
+    "mushroom cultivation",
+    "真菌學",
+    "真菌学"
+   ],
+   "duty": [
+    "cultivated mushrooms",
+    "grew mushrooms",
+    "mushroom production",
+    "栽培食用菇",
+    "种植食用菌"
+   ]
+  },
+  {
+   "source": "coffee grower",
+   "label": "咖啡栽培",
+   "study": [
+    "coffee cultivation",
+    "crop science",
+    "咖啡栽培",
+    "作物學",
+    "作物学"
+   ],
+   "duty": [
+    "grew coffee",
+    "managed coffee plantations",
+    "cultivated coffee",
+    "種植咖啡",
+    "种植咖啡"
+   ]
+  }
+ ],
+ "dog-trainer-or-handler": [
+  {
+   "source": "obey commands",
+   "label": "犬隻訓練",
+   "study": [
+    "canine behaviour",
+    "canine behavior",
+    "dog training",
+    "犬隻行為",
+    "犬类行为"
+   ],
+   "duty": [
+    "trained dogs",
+    "trained detection dogs",
+    "canine obedience training",
+    "訓練犬隻",
+    "训练犬只"
+   ]
+  }
+ ],
+ "dog-and-horse-racing-official": [
+  {
+   "source": "racing rules",
+   "label": "賽事規則執行",
+   "study": [
+    "racing regulations",
+    "racing integrity",
+    "賽馬規則",
+    "赛马规则"
+   ],
+   "duty": [
+    "enforced racing rules",
+    "officiated horse races",
+    "officiated greyhound races",
+    "執行賽馬規則",
+    "执行赛马规则"
+   ]
+  }
+ ],
+ "first-aid-trainer": [
+  {
+   "source": "first aid training",
+   "label": "急救教學",
+   "study": [
+    "first aid",
+    "emergency care",
+    "急救"
+   ],
+   "duty": [
+    "taught first aid",
+    "delivered first aid training",
+    "conducted first aid courses",
+    "教授急救",
+    "講授急救",
+    "讲授急救"
+   ]
+  }
+ ],
+ "flower-grower": [
+  {
+   "source": "flowering and foliage",
+   "label": "花卉栽培",
+   "study": [
+    "floriculture",
+    "ornamental horticulture",
+    "花卉栽培",
+    "觀賞園藝",
+    "观赏园艺"
+   ],
+   "duty": [
+    "grew flowers",
+    "cultivated flowers",
+    "managed flower production",
+    "種植花卉",
+    "种植花卉"
+   ]
+  }
+ ],
+ "grape-grower": [
+  {
+   "source": "wine grapes",
+   "label": "葡萄種植",
+   "study": [
+    "viticulture",
+    "vineyard management",
+    "葡萄栽培"
+   ],
+   "duty": [
+    "grew grapes",
+    "managed vineyards",
+    "grew wine grapes",
+    "種植葡萄",
+    "种植葡萄"
+   ]
+  }
+ ],
+ "historian": [
+  {
+   "source": "history of human activity",
+   "label": "史料研究",
+   "study": [
+    "history",
+    "historiography",
+    "歷史學",
+    "历史学",
+    "史學",
+    "史学"
+   ],
+   "duty": [
+    "conducted historical research",
+    "analysed historical sources",
+    "analyzed historical sources",
+    "研究史料",
+    "分析史料"
+   ]
+  }
+ ],
+ "kennel-hand": [
+  {
+   "source": "cleaning kennels",
+   "label": "犬舍照護",
+   "study": [
+    "animal care",
+    "canine care",
+    "動物照護",
+    "动物护理"
+   ],
+   "duty": [
+    "cleaned kennels",
+    "cleaning kennels",
+    "fed and exercised dogs",
+    "清潔犬舍",
+    "清洁犬舍"
+   ]
+  }
+ ],
+ "livestock-farmers-nec": [
+  {
+   "source": "alpaca farmer",
+   "label": "羊駝飼養",
+   "study": [
+    "animal science",
+    "livestock production",
+    "畜牧學",
+    "畜牧学"
+   ],
+   "duty": [
+    "raised alpacas",
+    "bred alpacas",
+    "飼養羊駝",
+    "饲养羊驼"
+   ]
+  },
+  {
+   "source": "dog breeder",
+   "label": "犬隻繁育",
+   "study": [
+    "canine genetics",
+    "animal breeding",
+    "動物育種",
+    "动物育种"
+   ],
+   "duty": [
+    "bred dogs",
+    "managed canine breeding",
+    "繁育犬隻",
+    "繁育犬只"
+   ]
+  }
+ ],
+ "marine-biologist": [
+  {
+   "source": "living in the sea",
+   "label": "海洋生物研究",
+   "study": [
+    "marine biology",
+    "marine ecology",
+    "海洋生物",
+    "海洋生態",
+    "海洋生态"
+   ],
+   "duty": [
+    "studied marine organisms",
+    "conducted marine research",
+    "analysed marine ecosystems",
+    "研究海洋生物",
+    "調查海洋生態",
+    "调查海洋生态"
+   ]
+  }
+ ],
+ "meteorologist": [
+  {
+   "source": "weather and climate",
+   "label": "氣象預報",
+   "study": [
+    "meteorology",
+    "atmospheric science",
+    "氣象學",
+    "气象学",
+    "大氣科學",
+    "大气科学"
+   ],
+   "duty": [
+    "forecast weather",
+    "forecasted weather",
+    "produced weather forecasts",
+    "weather forecasting",
+    "製作天氣預報",
+    "制作天气预报"
+   ]
+  }
+ ],
+ "mine-deputy": [
+  {
+   "source": "safety of mining operations",
+   "label": "礦場安全",
+   "study": [
+    "mine safety",
+    "mining engineering",
+    "礦場安全",
+    "矿山安全"
+   ],
+   "duty": [
+    "supervised miners",
+    "oversaw mine safety",
+    "managed mine safety",
+    "監督礦場安全",
+    "监督矿山安全"
+   ]
+  }
+ ],
+ "mixed-crop-and-livestock-farmer": [
+  {
+   "source": "grow crops",
+   "label": "作物種植",
+   "study": [
+    "crop science",
+    "agronomy",
+    "作物學",
+    "作物学",
+    "農藝學",
+    "农艺学"
+   ],
+   "duty": [
+    "grew crops",
+    "cultivated crops",
+    "managed crop production",
+    "種植作物",
+    "种植作物"
+   ]
+  },
+  {
+   "source": "raise livestock",
+   "label": "牲畜繁育",
+   "study": [
+    "animal husbandry",
+    "livestock production",
+    "畜牧學",
+    "畜牧学"
+   ],
+   "duty": [
+    "raised livestock",
+    "bred livestock",
+    "managed livestock production",
+    "飼養牲畜",
+    "饲养牲畜"
+   ]
+  }
+ ],
+ "mixed-crop-farmer": [
+  {
+   "source": "variety of crops",
+   "label": "多種作物栽培",
+   "study": [
+    "agronomy",
+    "crop science",
+    "作物學",
+    "作物学"
+   ],
+   "duty": [
+    "grew multiple crops",
+    "cultivated multiple crops",
+    "crop diversification",
+    "種植多種作物",
+    "种植多种作物"
+   ]
+  }
+ ],
+ "other-sports-official": [
+  {
+   "source": "sporting rules",
+   "label": "運動賽事管理",
+   "study": [
+    "sports management",
+    "sport administration",
+    "運動管理",
+    "体育管理"
+   ],
+   "duty": [
+    "coordinated sporting events",
+    "enforced sporting rules",
+    "managed sports competitions",
+    "統籌體育賽事",
+    "统筹体育赛事"
+   ]
+  }
+ ],
+ "park-ranger": [
+  {
+   "source": "nature reserve",
+   "label": "自然保護區管理",
+   "study": [
+    "conservation biology",
+    "park management",
+    "生態保育",
+    "生态保护"
+   ],
+   "duty": [
+    "managed nature reserves",
+    "patrolled national parks",
+    "managed national parks",
+    "管理自然保護區",
+    "管理自然保护区"
+   ]
+  }
+ ],
+ "performing-arts-technician-nec": [
+  {
+   "source": "Microphone Boom Operator",
+   "label": "演出收音",
+   "study": [
+    "audio engineering",
+    "sound production",
+    "錄音工程",
+    "录音工程"
+   ],
+   "duty": [
+    "operated boom microphones",
+    "recorded live performances",
+    "現場收音",
+    "现场收音"
+   ]
+  },
+  {
+   "source": "Special Effects Person",
+   "label": "演出特效",
+   "study": [
+    "stage effects",
+    "special effects",
+    "舞台特效"
+   ],
+   "duty": [
+    "operated stage effects",
+    "created special effects",
+    "製作舞台特效",
+    "制作舞台特效"
+   ]
+  }
+ ],
+ "school-laboratory-technician": [
+  {
+   "source": "prepares experiments",
+   "label": "教學實驗準備",
+   "study": [
+    "laboratory techniques",
+    "analytical chemistry",
+    "實驗技術",
+    "实验技术"
+   ],
+   "duty": [
+    "prepared school experiments",
+    "prepared experiments",
+    "prepared microscope slides",
+    "準備教學實驗",
+    "准备教学实验"
+   ]
+  }
+ ],
+ "science-technicians-nec": [
+  {
+   "source": "calibration technician",
+   "label": "儀器校準",
+   "study": [
+    "metrology",
+    "instrumentation",
+    "測量學",
+    "计量学"
+   ],
+   "duty": [
+    "calibrated instruments",
+    "calibrated laboratory equipment",
+    "校準儀器",
+    "校准仪器"
+   ]
+  },
+  {
+   "source": "optics technical officer",
+   "label": "光學測試",
+   "study": [
+    "optics",
+    "photonics",
+    "光學",
+    "光学"
+   ],
+   "duty": [
+    "tested optical systems",
+    "performed optical tests",
+    "檢測光學系統",
+    "检测光学系统"
+   ]
+  }
+ ],
+ "shearer": [
+  {
+   "source": "removes wool",
+   "label": "剪羊毛",
+   "study": [
+    "shearing",
+    "wool harvesting",
+    "剪羊毛"
+   ],
+   "duty": [
+    "sheared sheep",
+    "shore sheep",
+    "removed wool",
+    "為羊剪毛",
+    "为羊剪毛"
+   ]
+  }
+ ],
+ "sheep-farmer": [
+  {
+   "source": "raise sheep",
+   "label": "綿羊繁育",
+   "study": [
+    "sheep husbandry",
+    "sheep production",
+    "animal science",
+    "綿羊飼養",
+    "绵羊饲养"
+   ],
+   "duty": [
+    "raised sheep",
+    "bred sheep",
+    "managed sheep flocks",
+    "飼養綿羊",
+    "饲养绵羊"
+   ]
+  }
+ ],
+ "specialist-managers-nec": [
+  {
+   "source": "Airport Manager",
+   "label": "機場管理",
+   "study": [
+    "airport management",
+    "aviation management",
+    "機場管理",
+    "机场管理"
+   ],
+   "duty": [
+    "managed airport operations",
+    "directed airport operations",
+    "管理機場營運",
+    "管理机场运营"
+   ]
+  },
+  {
+   "source": "Security Manager",
+   "label": "實體保安管理",
+   "study": [
+    "physical security",
+    "security management",
+    "保安管理"
+   ],
+   "duty": [
+    "managed physical security",
+    "directed security operations",
+    "管理保安團隊",
+    "管理保安团队"
+   ]
+  }
+ ],
+ "sports-umpire": [
+  {
+   "source": "enforcing match rules",
+   "label": "比賽裁判",
+   "study": [
+    "sports officiating",
+    "refereeing",
+    "裁判學",
+    "裁判学"
+   ],
+   "duty": [
+    "refereed matches",
+    "officiated matches",
+    "enforced match rules",
+    "擔任比賽裁判",
+    "担任比赛裁判"
+   ]
+  }
+ ],
+ "stock-and-station-agent": [
+  {
+   "source": "rural property",
+   "label": "農地與牲畜交易",
+   "study": [
+    "rural property",
+    "agribusiness",
+    "農業經營",
+    "农业经营"
+   ],
+   "duty": [
+    "sold rural property",
+    "brokered livestock sales",
+    "negotiated livestock sales",
+    "代理農地買賣",
+    "代理农地买卖"
+   ]
+  }
+ ],
+ "sugar-cane-grower": [
+  {
+   "source": "sugar cane",
+   "label": "甘蔗栽培",
+   "study": [
+    "agronomy",
+    "sugarcane production",
+    "甘蔗栽培"
+   ],
+   "duty": [
+    "grew sugar cane",
+    "grew sugarcane",
+    "cultivated sugarcane",
+    "種植甘蔗",
+    "种植甘蔗"
+   ]
+  }
+ ],
+ "travel-attendants-nec": [
+  {
+   "source": "Marine Steward",
+   "label": "船舶旅客服務",
+   "study": [
+    "maritime safety",
+    "passenger services",
+    "海事安全"
+   ],
+   "duty": [
+    "assisted ship passengers",
+    "conducted passenger safety drills",
+    "船上旅客服務",
+    "船上旅客服务"
+   ]
+  }
+ ],
+ "turf-grower": [
+  {
+   "source": "grow turf",
+   "label": "草皮栽培",
+   "study": [
+    "turf management",
+    "turfgrass science",
+    "草坪管理"
+   ],
+   "duty": [
+    "grew turf",
+    "managed turf production",
+    "cultivated turf",
+    "種植草皮",
+    "种植草皮"
+   ]
+  }
+ ],
+ "university-lecturer": [
+  {
+   "source": "lectures students",
+   "label": "大學授課",
+   "study": [
+    "higher education",
+    "university teaching",
+    "高等教育"
+   ],
+   "duty": [
+    "delivered university lectures",
+    "taught undergraduate courses",
+    "教授大學課程",
+    "教授大学课程"
+   ]
+  },
+  {
+   "source": "conducts research",
+   "label": "學術研究",
+   "study": [
+    "research methods",
+    "research methodology",
+    "研究方法"
+   ],
+   "duty": [
+    "conducted independent research",
+    "published research findings",
+    "主持學術研究",
+    "主持学术研究"
+   ]
+  }
+ ],
+ "university-tutor": [
+  {
+   "source": "conducts tutorials",
+   "label": "大學輔導教學",
+   "study": [
+    "higher education",
+    "pedagogy",
+    "高等教育",
+    "教學法",
+    "教学法"
+   ],
+   "duty": [
+    "conducted tutorials",
+    "led tutorials",
+    "led university tutorials",
+    "主持輔導課",
+    "主持辅导课"
+   ]
+  }
+ ],
+ "wine-maker": [
+  {
+   "source": "production of wine",
+   "label": "葡萄酒釀製",
+   "study": [
+    "oenology",
+    "enology",
+    "winemaking",
+    "葡萄酒釀造",
+    "葡萄酒酿造"
+   ],
+   "duty": [
+    "produced wine",
+    "supervised wine production",
+    "managed wine fermentation",
+    "釀製葡萄酒",
+    "酿制葡萄酒"
+   ]
+  }
+ ]
+}

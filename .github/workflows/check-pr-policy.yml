@@ -1,0 +1,146 @@
+name: Check occupation and assessment snapshots
+on:
+  schedule:
+    - cron: '17 19 * * 0'
+  pull_request:
+    paths: ['pr/**', 'scripts/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validity:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/check-grant-sources.mjs --live
+      - if: always()
+        run: node scripts/check-vet-qualification.mjs --live
+      - if: always()
+        run: node scripts/check-invitation-sources.mjs --live
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/test-rule-version.mjs
+      - name: Check conditional fields and self-attestation
+        run: |
+          node scripts/test-review-visibility.mjs
+          node scripts/test-material-actions.mjs "$RUNNER_TEMP/RewardSchool-material-actions.csv"
+          node scripts/test-selection-status.mjs
+          node scripts/test-evidence-status.mjs
+          node scripts/test-submitted-evidence.mjs
+          node scripts/test-invitation-timing.mjs "$RUNNER_TEMP"
+          node scripts/audit-assessment-fields.mjs "$RUNNER_TEMP"
+          node scripts/audit-multiline.mjs "$RUNNER_TEMP"
+          node scripts/audit-choices.mjs "$RUNNER_TEMP"
+          node scripts/audit-calendar.mjs "$RUNNER_TEMP"
+          node scripts/audit-numeric-constraints.mjs "$RUNNER_TEMP"
+          node scripts/test-field-scenarios.mjs "$RUNNER_TEMP"
+          node scripts/test-field-outcomes.mjs "$RUNNER_TEMP"
+          node scripts/test-material-branches.mjs "$RUNNER_TEMP"
+          node scripts/test-branch-effects.mjs "$RUNNER_TEMP"
+      - name: Reconcile occupation, authority and field keys
+        shell: pwsh
+        run: |
+          ./scripts/check-field-reports.ps1 -Directory $env:RUNNER_TEMP
+          ./scripts/check-material-actions.ps1 -Directory $env:RUNNER_TEMP
+      - run: node scripts/test-assessment.mjs
+      - run: node scripts/test-criteria.mjs
+      - run: node scripts/test-special.mjs
+      - run: node scripts/test-acs.mjs
+      - run: node scripts/test-acs-equivalent.mjs
+      - run: node scripts/test-acs-service.mjs
+      - run: node scripts/test-anmac.mjs
+      - run: node scripts/test-anmac-window.mjs
+      - run: node scripts/test-anmac-exams.mjs
+      - run: node scripts/test-vet.mjs
+      - run: node scripts/test-vet-concurrent.mjs
+      - run: node scripts/test-vet-qualification.mjs
+      - run: node scripts/test-vet-leave.mjs
+      - run: node scripts/test-job-ready.mjs
+      - run: node scripts/test-job-pay.mjs "$RUNNER_TEMP/RewardSchool-JRP-pay.csv"
+      - run: node scripts/test-job-final.mjs "$RUNNER_TEMP/RewardSchool-JRFA-pay.csv"
+      - run: node scripts/test-final-pay-matrix.mjs "$RUNNER_TEMP/RewardSchool-JRFA-matrix.csv"
+      - run: node scripts/test-pay-isolation.mjs "$RUNNER_TEMP"
+      - if: github.event_name != 'pull_request'
+        run: node scripts/check-job-ready.mjs --live
+      - run: node scripts/test-offshore.mjs
+      - if: github.event_name != 'pull_request'
+        run: node scripts/check-offshore.mjs --live
+      - run: node scripts/test-provisional.mjs
+      - run: node scripts/test-trade-unit-results.mjs
+      - run: node scripts/test-trade-preview.mjs
+      - run: node scripts/test-trade-evidence.mjs
+      - run: node scripts/test-trade-groups.mjs
+      - run: node scripts/test-trade-weight.mjs
+      - run: node scripts/test-msa.mjs
+      - run: node scripts/test-trade-days.mjs
+      - run: node scripts/test-medical.mjs
+      - run: node scripts/test-medical-service.mjs
+      - run: node scripts/test-med-rotation.mjs "$RUNNER_TEMP"
+      - run: node scripts/test-survey.mjs
+      - run: node scripts/test-quantity.mjs
+      - run: node scripts/test-physio.mjs
+      - run: node scripts/test-physics.mjs
+      - run: node scripts/test-aopa.mjs
+      - run: node scripts/test-occupational.mjs
+      - run: node scripts/test-speech.mjs
+      - run: node scripts/test-dietetics.mjs
+      - run: node scripts/test-veterinary.mjs
+      - run: node scripts/test-architecture.mjs
+      - run: node scripts/test-nuclear.mjs
+      - run: node scripts/test-aviation.mjs
+      - run: node scripts/test-dental.mjs
+      - run: node scripts/test-pharmacy.mjs
+      - run: node scripts/test-naati.mjs
+      - run: node scripts/test-imaging.mjs
+      - run: node scripts/test-laboratory.mjs
+      - run: node scripts/test-psychology.mjs
+      - run: node scripts/test-childcare.mjs
+      - run: node scripts/test-nqf-codes.mjs
+      - run: node scripts/test-social.mjs
+      - run: node scripts/test-community.mjs
+      - run: node scripts/test-management.mjs
+      - run: node scripts/test-intake.mjs
+      - run: node scripts/test-scan-mask.mjs
+      - run: node scripts/test-transfer.mjs
+      - run: node scripts/test-law.mjs
+      - run: node scripts/test-boards.mjs
+      - run: node scripts/test-osteo.mjs
+      - run: node scripts/test-osteo-records.mjs "$RUNNER_TEMP"
+      - run: node scripts/test-osteo-batch.mjs "$RUNNER_TEMP"
+      - run: node scripts/test-chiro.mjs
+      - run: node scripts/test-regulated.mjs
+      - run: node scripts/test-maritime.mjs
+      - run: node scripts/test-subjects.mjs
+      - run: node scripts/test-accounting.mjs
+      - run: node scripts/test-teachers.mjs
+      - if: github.event_name != 'pull_request'
+        run: node scripts/check-teachers.mjs --live
+      - run: node scripts/test-engineering.mjs
+      - if: github.event_name != 'pull_request'
+        run: node scripts/check-engineering.mjs --live
+      - run: node scripts/test-ledger.mjs
+      - run: node scripts/test-pr.mjs
+      - run: node scripts/check-grant-sources.mjs
+      - run: node scripts/test-discovery.mjs
+      - run: node scripts/test-search.mjs
+      - run: node scripts/test-work-layout.mjs
+      - run: node scripts/test-course-layout.mjs
+      - run: node scripts/test-major-search.mjs
+      - run: node scripts/test-submitted.mjs
+      - if: github.event_name != 'pull_request'
+        run: node scripts/check-policy.mjs --live

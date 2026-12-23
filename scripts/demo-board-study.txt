@@ -1,0 +1,9 @@
+Academic Transcript
+University of Northampton
+Bachelor of Science (Honours) in Podiatry
+POD101 Anatomy 6 credits PASS
+POD102 Biomechanics 6 credits PASS
+POD103 Wound Management 6 credits PASS
+POD104 Pharmacology 6 credits FAIL
+POD105 Infection Control 6 credits PASS
+POD106 Dermatology 6 credits PASS

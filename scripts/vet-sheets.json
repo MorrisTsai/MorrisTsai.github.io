@@ -1,0 +1,540 @@
+{
+ "animal-attendants-and-trainers-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1321/2013-anzsco",
+    "sha256": "3f67466cb4aa317f1166ad910491ea9a295bc5cdabd4aaf528f13c7f8cb8e87c"
+   }
+  ],
+  "note": "按实际细分职业核对学历和职责，并检查是否有更具体的职业代码。"
+ },
+ "antique-dealer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1447/2013-anzsco",
+    "sha256": "9e0aae0ebaefcd6775fd78b887b48bd66a9964f129364203f0d5b0cf5bec3ae6"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "aquaculture-farmer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1278/2013-anzsco",
+    "sha256": "0149a721b9a38c377f8b1c63fa6fe690b352cfed35b9177c445af729a613aa35"
+   }
+  ],
+  "note": "核对水产养殖主修方向。",
+  "majors": [
+   "Aquaculture"
+  ]
+ },
+ "auctioneer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1459/2013-anzsco",
+    "sha256": "bdd9aa23e4ec869024a7a90edd001e577fbf8d086e03041f778c771cb66a312c"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "beef-cattle-farmer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1279/2013-anzsco",
+    "sha256": "6b4ac461ad9bc39abec0e45b5a834dd1338de1263c081f372fa02d1630615c81"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "complementary-health-therapists-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1249/2013-anzsco",
+    "sha256": "4994d65952ae7002e98b1a496993379718a2a3625b2a061e93029eff235693df"
+   }
+  ],
+  "note": "按实际细分职业核对学历和职责，并检查是否有更具体的职业代码。"
+ },
+ "conservator": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1280/2013-anzsco",
+    "sha256": "a5de097347a45f88d560110316738d5946bcd8abbee292ead3f650be9a2fea9f"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "court-bailiff-or-sherriff-aus-court-collections-officer-nz": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1414/2013-anzsco",
+    "sha256": "dcc7c8c448d3d851e2708cdfbe21d0fa20216b768bc046035f5de0dedaf8c6e2"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "crop-farmers-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1282/2013-anzsco",
+    "sha256": "b8df32bb8baf30fb8c585af92b4bd145af857281402c8b4e9530914803ad9e1a"
+   }
+  ],
+  "note": "按实际细分职业核对学历和职责，并检查是否有更具体的职业代码。"
+ },
+ "dog-trainer-or-handler": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1271/2013-anzsco",
+    "sha256": "fb5017bedc952f43eb71649a143c49527e4dd628f22232ad5996cd91ba5ef480"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "dog-and-horse-racing-official": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1418/2013-anzsco",
+    "sha256": "a270c7aa2e455317b6b95e9a0ecb3d740dc9d17df727e64c115ef6331e820780"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "electorate-officer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1344/2013-anzsco",
+    "sha256": "432024f1d1e0196d0e4a91345a95c8e702072b0d8828929214a2cb908502ad4f"
+   }
+  ],
+  "note": "未指定唯一主修。以下仅为可能相关的学科或课程，未列入不等于不符合。",
+  "majors": [
+   "History",
+   "Political Science",
+   "Government",
+   "Economics",
+   "Sociology",
+   "Anthropology",
+   "Media and Communication",
+   "Public Relations",
+   "International Studies",
+   "Quantitative Social Research",
+   "Human Resource Management",
+   "Financial Planning",
+   "Political Theory and Institutional Design",
+   "Global Environmental Politics",
+   "Political and Social Inquiry",
+   "Public Affairs",
+   "Business and Government",
+   "Trade Policy and Politics",
+   "International Political Economy",
+   "Microeconomics and Macroeconomics",
+   "Public Finance"
+  ]
+ },
+ "exercise-physiologist": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1257/2013-anzsco",
+    "sha256": "7c2bd218e714f524e51fa804097c784d42c533e29c95da6d7ea18bf277312d4f"
+   }
+  ],
+  "note": "物理治疗学历或工作不可用于本职业。",
+  "majors": [
+   "Exercise Physiology",
+   "Exercise Science",
+   "Sports Science"
+  ],
+  "negative": [
+   "Physiotherapy"
+  ]
+ },
+ "faculty-head": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1327/2013-anzsco",
+    "sha256": "b465577736b671f810daf1c54fce2b4e3737904cf4a1008e0356dbe0d92f451c"
+   }
+  ],
+  "note": "核对院系实际教授领域或一般教育方向。",
+  "majors": [
+   "General Education"
+  ]
+ },
+ "first-aid-trainer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1273/2013-anzsco",
+    "sha256": "ddc8a4a4d650ac6d331da7947a4b440f0339699b8cca94f401a4f53d5f136728"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "flower-grower": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1285/2013-anzsco",
+    "sha256": "14f13a5e9bba056374df8bebddc7277c9060fedd4145a214eebead4329ea5f3b"
+   },
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1285/2022-anzsco",
+    "sha256": "f54cccd955898b76449e60ea036a4225e03cedcc9d5fc6c891f47af59f887fe2"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "grape-grower": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1289/2013-anzsco",
+    "sha256": "a8ee5af025a92120fb5946b10a0dd1e69f256c9f04375d37f5ecd256d537aa87"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "historian": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1328/2013-anzsco",
+    "sha256": "f10dddb1fa5d89be9cfa719718abdc3650c8511807eb5ce777f0042ee2989195"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "journalists-and-other-writers-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/294/2013-anzsco",
+    "sha256": "ae9fd1cbbc0133f412cd63bd7e29add73dbfafbfce4b165d15fec187a0025942"
+   }
+  ],
+  "note": "评论员与评论对象直接相关的艺术学历需结合实际工作个案核对。",
+  "majors": [
+   "Journalism",
+   "Media Studies",
+   "Written Communication"
+  ]
+ },
+ "kennel-hand": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1274/2013-anzsco",
+    "sha256": "a08114337fd1cedf140ee1f4f02c73a4bd744f820f23e41f874d067bc7a12837"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "livestock-farmers-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1292/2013-anzsco",
+    "sha256": "0f0682b3daa2116da651fe4867ec0fca2d38c47369ab30938477f3446284c643"
+   }
+  ],
+  "note": "按实际细分职业核对学历和职责，并检查是否有更具体的职业代码。"
+ },
+ "marine-biologist": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1263/2013-anzsco",
+    "sha256": "2c84da98866aa8090e1d7673736bebef539036b18f55a783b41c63b3d91e8863"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "meteorologist": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1265/2013-anzsco",
+    "sha256": "ddb35e260ac59c42f253ef4455724a3fb53dffebd4622395ae72d43498768e99"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "mine-deputy": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/362/2013-anzsco",
+    "sha256": "3baa5c9f5208bc25ff6dfea590287368f561d614a1fe94555ea2283f810ab2de"
+   }
+  ],
+  "note": "核对采矿相关专业及核心能力，不凭单个科目推断主修。"
+ },
+ "mixed-crop-and-livestock-farmer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1295/2013-anzsco",
+    "sha256": "f2a5b1601c93a0e8ef109a1f12c06f1197ce88db6e777db9e161bcf078627bbd"
+   }
+  ],
+  "note": "园艺、植物学等需结合实际作物课程逐案核对。环境科学另核可持续农业内容。",
+  "topics": [
+   "Horticulture",
+   "Crop farming",
+   "Production horticulture",
+   "Botany",
+   "Plant sciences",
+   "Permaculture",
+   "Environmental science",
+   "Sustainable farming methods"
+  ]
+ },
+ "mixed-crop-farmer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1296/2013-anzsco",
+    "sha256": "c7dd5c6922906aa8dfc945af6786f2d3a099224dec58f8d0dd7ee7e8a70df4a7"
+   }
+  ],
+  "note": "对照作物种植实际工作与学历。原页列有工作任务，不当作专业名称。"
+ },
+ "other-sports-official": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1425/2013-anzsco",
+    "sha256": "b61a59b99a429193babebf6dd78b0792f3a95fe4296880b52759c910b5bd4c48"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "park-ranger": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1267/2013-anzsco",
+    "sha256": "bd157b9e8148b9fccd4fd9c3ac31bf8c6fc157ca44c5808b68fad17df515a61f"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "performing-arts-technician-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1426/2013-anzsco",
+    "sha256": "b1f6047edd28427306dce6a166ae1d14d0fb62aaaeecf6dcf265e69a39a2eb44"
+   }
+  ],
+  "note": "按实际细分职业核对学历和职责，并检查是否有更具体的职业代码。"
+ },
+ "regulatory-affairs-manager": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1595/2013-anzsco",
+    "sha256": "fdaa9b0a1e92338ee5bf38059a4d77f56ee122500480ed6c889faefcc6581b87"
+   }
+  ],
+  "note": "须与实际法规管理行业高度相关。商业或金融背景需结合就业个案核对。",
+  "majors": [
+   "Natural Science",
+   "Biotechnology",
+   "Biology",
+   "Chemistry",
+   "Molecular Biology",
+   "Biomedical Engineering",
+   "Engineering",
+   "Materials Science",
+   "Agriculture",
+   "Pharmaceutical Science",
+   "Medical Science",
+   "Medicine",
+   "Quality study",
+   "Quality management",
+   "Health Science",
+   "Allied health"
+  ]
+ },
+ "research-and-development-manager": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/302/2013-anzsco",
+    "sha256": "dc340ca0cb9333f696820b08b2d1ff73ed1ae6e1374a8978228dd007d325c96b"
+   }
+  ],
+  "note": "须与具体研发领域和后续工作相关，另核研究内容。",
+  "majors": [
+   "Science",
+   "Engineering",
+   "Materials Science",
+   "Agriculture",
+   "Pharmaceutical Science",
+   "Medical Science",
+   "Textiles",
+   "Aeronautical Science",
+   "Computer Science",
+   "Building Technology",
+   "Food Technology",
+   "DNA Technology",
+   "Manufacturing Technology",
+   "Communication Technology",
+   "Educational Technology"
+  ]
+ },
+ "school-laboratory-technician": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1315/2013-anzsco",
+    "sha256": "89dc2a4028eba7ce824cf486055a1de131bc961945654b1dd32bf56330d92ed0"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "science-technicians-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1316/2013-anzsco",
+    "sha256": "b6fe623d68b5173cb75b81dc6015d5fa31ff9dac7637eb137d4a1d3662afe96d"
+   }
+  ],
+  "note": "核对科学类学历与实际技术工作的学科方向。"
+ },
+ "shearer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1276/2013-anzsco",
+    "sha256": "6c7b4837f6a88b5939b2182eaeb2521fec642e1eba879d867f4893d9e8b23259"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "sheep-farmer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1301/2013-anzsco",
+    "sha256": "30e077023b39340bb0300cc55571cd34f198fa44fd8afa2cddf4aaa1116cfe4e"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "social-professionals-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/280/2013-anzsco",
+    "sha256": "d30f84f9834e8766106998ac309bff623e42397099170e977b48c50428ec4236"
+   }
+  ],
+  "note": "社会学仅为社会学家方向示例。跨学科须证明与实际工作相关，社会工作通常不视为高度相关。",
+  "majors": [
+   "Sociology"
+  ]
+ },
+ "specialist-managers-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/324/2013-anzsco",
+    "sha256": "ed413d5240899483af6de1c4ae8d09c3f6e96d8f0eb1e196195078547b3dd36f"
+   }
+  ],
+  "note": "按实际细分职业核对学历和职责，并检查是否有更具体的职业代码。"
+ },
+ "sports-umpire": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1428/2013-anzsco",
+    "sha256": "222b33b05529dd5bc5a2cb58a429867f932f80756c334cdea9e048bc701cd9d2"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "stock-and-station-agent": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1487/2013-anzsco",
+    "sha256": "df93fe9354fb4db9d7708d1e9958a3c2b8d6157022e97bef6c2b77179656d1e3"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "sugar-cane-grower": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1302/2013-anzsco",
+    "sha256": "b95e97a9a045e7c00a52de19b1bf102725f23ab7c55f6c38ff5b23c362cb1aad"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "technical-sales-representative-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/376/2013-anzsco",
+    "sha256": "c84d647ef85a9cf56cc40fdc4667c66f0698dc64392b37ebd390424765fb44d6"
+   }
+  ],
+  "note": "对照所销售产品的专业领域及市场营销背景。",
+  "majors": [
+   "Marketing"
+  ]
+ },
+ "travel-attendants-nec": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1488/2013-anzsco",
+    "sha256": "61157476ab1325b2702e4f94f864c0c0525b01e9fb74f55a6120686255ceff13"
+   }
+  ],
+  "note": "原文在任务栏列出以下方向，仅作核对线索。",
+  "topics": [
+   "Travel and Tourism Management",
+   "Hospitality Management",
+   "Customer Service Management"
+  ]
+ },
+ "turf-grower": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1303/2013-anzsco",
+    "sha256": "556ee407aa7edf6fd36a180d85133147581548369c1449f8907691c01d3184ba"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ },
+ "university-lecturer": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/282/2013-anzsco",
+    "sha256": "467c987b825d3c762dd8f417f05eaed120ef2d6a5235d611ae4030a04652862f"
+   }
+  ],
+  "note": "学科须与教学及研究方向高度相关。核对研究发表、岗位及薪酬。"
+ },
+ "university-tutor": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1334/2013-anzsco",
+    "sha256": "4645ac962a103f26ec1d1f13912899444dfb0d5a0bc79534b9ecefcab0e62981"
+   }
+  ],
+  "note": "核对任教学科及研究方向。不要套用讲师的论文发表要求。"
+ },
+ "vocational-education-teacher-non-trades": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1478/2013-anzsco",
+    "sha256": "d4c41efa54d0fa13411b4456cd80590dbc44d0c5f34adc03a735bf2ef3910904"
+   }
+  ],
+  "note": "非技工教学方向、成人教育或职业教育与培训。额外资格按授课层级个案审查。",
+  "majors": [
+   "Adult Education",
+   "Vocational Education and Training"
+  ],
+  "topics": [
+   "Course Design Delivery and Evaluation",
+   "Adult Learning and Assessment",
+   "Teaching in a Tertiary Setting",
+   "Teaching and Training in VET",
+   "Language, Literacy and Numeracy in VET",
+   "Research in VET",
+   "Educational Research Methodology"
+  ]
+ },
+ "wine-maker": {
+  "sheets": [
+   {
+    "url": "https://www.vetassess.com.au/information-sheet/1304/2013-anzsco",
+    "sha256": "856d53bc46f84a0518baff7cd6820767c1bdafc78b1a12b3524d1de4fa6af982"
+   }
+  ],
+  "note": "该资料未提取固定主修清单。请按所选路径核对资格层级、专业及实际工作内容。"
+ }
+}

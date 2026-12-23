@@ -1,0 +1,10 @@
+MEM31925 Certificate III in Engineering - Fabrication Trade (Welding)
+MEM05004 C
+MEM05004 C
+MEM05005 Competent
+MEM11011 C
+MEM16006 C
+MEM13015 C
+MEM13015 Not Yet Competent
+MEM05006 RPL
+MEM05007 FAIL

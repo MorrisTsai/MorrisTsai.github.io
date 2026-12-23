@@ -1,0 +1,6 @@
+Bachelor of Computer Science
+Subject Credits Grade
+CS101 Software development 12 HD
+CS102 Database systems 6 P
+CS103 Financial accounting 6 C
+Completion date: 2021-07-01

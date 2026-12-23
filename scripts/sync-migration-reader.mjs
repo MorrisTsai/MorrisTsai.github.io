@@ -21,6 +21,8 @@ async function copy(directory,relative=''){
   if(entry.isDirectory()){await fs.mkdir(target,{recursive:true});await copy(path.join(directory,entry.name),name);continue;}
   if(!entry.isFile())continue;
   let body=await fs.readFile(path.join(directory,entry.name));
+  // Hash the LF bytes that GitHub Pages serves, even from a Windows checkout.
+  if(/\.(?:css|js|html|json|txt|svg)$/i.test(name))body=Buffer.from(body.toString('utf8').replaceAll('\r\n','\n'));
   if(name==='index.html'){
    let html=body.toString('utf8');
    html=html.replace('<title>','<link rel="canonical" href="https://www.rewardschool.com.au/migration/">\n  <title>');

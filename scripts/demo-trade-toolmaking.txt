@@ -1,0 +1,7 @@
+MEM31519 Certificate III in Engineering - Toolmaking Trade
+Qualification release: R3
+MEM06007 C
+MEM07005 C
+MEM07006 C
+MEM07007 C
+MEM07008 C
