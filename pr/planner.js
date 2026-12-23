@@ -205,7 +205,7 @@ try{
  initialiseProfiles(enriched,index)
  search=buildFinder(enriched,index,evidence)
  stale=expired(data.date,Date.now())
- $('#snapshot').textContent=data.date+' 快照 · '+data.occupations.length+' 条职业记录 · 默认本机处理 · AI 整理需单独确认'
+ $('#snapshot').textContent=data.date+' 快照 · '+data.occupations.length+' 条职业记录 · 文件在本机读取，提交匹配时才发送遮蔽后的文字'
  select.disabled=$('#query').disabled=$('button[type=submit]').disabled=false
  $('#query').oninput=filter
  form.oninput=e=>{if(e.target!==$('#query')&&!e.target.closest('#ledger'))preview()}
